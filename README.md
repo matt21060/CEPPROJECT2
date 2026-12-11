@@ -6,7 +6,7 @@ Project Title: AI in Healthcare
 Team members:
 
 - Matthew Lucas Student Number: 124034257
-- Sayed Hassani Student Number:
+- Sayed Hassani Student Number:  118128198
 - Parinaz Oghbaei Student Number: 139517254
 
 ## Topic Summary:
