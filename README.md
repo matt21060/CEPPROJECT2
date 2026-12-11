@@ -14,7 +14,7 @@ Team members:
 Our project will explore AI in the healthcare sector. Healthcare is a constantly change environment where new research is used to save lives. AI can be very beneficial in improving the lives of patients through diagnosis and operational improvement.
 
 
-Youtube Link:
+Youtube Link: https://youtu.be/hLtTvbFlyKg
 
 Each Members Role:
 
