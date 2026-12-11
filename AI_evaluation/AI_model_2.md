@@ -1,4 +1,4 @@
-# AI model 1: Claude
+# AI model 1: Gemini
 ---
 ## Prompt: 
 ---
