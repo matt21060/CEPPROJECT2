@@ -1,14 +1,13 @@
 # AI model 1: Chat GPT
 ---
 ## Prompt: 
-
-```
+---
 You are an experienced college instructor evaluating a group presentation project for an introductory Computer Programming course.
 Course name is CEP 146 and is about the artificial intelligence.
 Your task is to assess our completed project using the official grading rubric provided below. 
 Evaluate the quality of our actual work, not just the general idea of our topic. Please review the project at the link and give me a score for each category based on the grading rubric that I mentioned.
-GitHub Repository: https://github.com/matt21060/CEPPROJECT2
-YouTube Video: https://youtu.be/hLtTvbFlyKg
+GitHub Repository: https://github.com/matt21060/CEPPROJECT2 
+YouTube Video: https://youtu.be/hLtTvbFlyKg 
 
 Grading Rubric (each category is worth 25 points, total out of 100):
 1. Content & Presentation (25 points)
@@ -48,7 +47,6 @@ Please provide:
 Our presentation focuses on Artificial Intelligence in Healthcare and its potential benefits, applications, and limitations. It highlights how AI can support healthcare professionals while addressing challenges such as accuracy and accountability.
 Please be honest and fair in your evaluation, First explain your scores briefly and give us some useful suggestions for improve our project. Second, if any information is missing or unclear tell me about it.
 
-```
 ---
 
 ### AI Response:
