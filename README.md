@@ -5,7 +5,7 @@ Project Title: AI in Healthcare
 
 Team members:
 
-- Matthew Lucas Student Number:
+- Matthew Lucas Student Number: 124034257
 - Sayed Hassani Student Number:
 - Parinaz Oghbaei Student Number:
 
@@ -18,6 +18,6 @@ Youtube Link:
 
 Each Members Role:
 
-- Matthew Lucas : Research, Script Creation, and Video Creation
-- Sayed Hassani: Reflection
+- Matthew Lucas : Research, Script Creation, Slide Creation and Video Creation
+- Sayed Hassani: Reflection, Slide Creation
 - Parinaz Oghbaei: AI Evaluation
