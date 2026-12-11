@@ -7,7 +7,7 @@ Team members:
 
 - Matthew Lucas Student Number: 124034257
 - Sayed Hassani Student Number:
-- Parinaz Oghbaei Student Number:
+- Parinaz Oghbaei Student Number: 139517254
 
 ## Topic Summary:
 
