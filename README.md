@@ -21,3 +21,8 @@ Each Members Role:
 - Matthew Lucas : Research, Script Creation, Slide Creation and Video Creation
 - Sayed Hassani: Reflection, Slide Creation
 - Parinaz Oghbaei: AI Evaluation
+
+## Discussion Question
+
+“As hospitals rely more on AI to detect diseases early, diagnose patients, and manage care, where should we draw the line between AI automation and human doctor judgment—especially if an AI and a physician disagree?”
+
