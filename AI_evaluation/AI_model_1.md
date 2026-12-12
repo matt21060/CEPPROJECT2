@@ -236,6 +236,7 @@ You did not present AI as a perfect solution. Discussing accountability, medical
 4. Most important improvements
 If I were advising your group before final submission, I would prioritize these:
 Priority	Improvement	Why it matters
+
 1	Complete AI evaluation documentation	Essential requirement worth 25 points
 2	Complete reflection comparing two AI models	Essential requirement worth 25 points
 3	Add a 2026 healthcare AI example	Improves the recency requirement
