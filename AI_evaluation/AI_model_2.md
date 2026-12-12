@@ -78,10 +78,15 @@ Why these scores
 Content & Presentation (14/25)
 
 Recency: Both sources are 2025 papers, and it's now December 2026. That's likely outside the 6–12 month window. "AI in Healthcare" is also a very broad topic rather than a specific recent development.
+
 Accuracy: The slides call AI diagnostic tools "remarkably accurate," but your own Source.md says a 2019 meta-analysis found 99% of imaging studies lacked rigorous methodology. That caveat never makes it into the slides. Slide 4 mentions genomes, which isn't in either listed source.
+
 Language: Slide 2 closely mirrors the Source 2 abstract ("delivery, administration, and patient experience of healthcare"). Rewrite it in your own words.
+
 Societal importance: Limitations are covered, but there's no clear "why this matters to society" moment.
+
 Discussion question: None in the slides or notes. The final slide is just "Thank you for listening!" I can't tell whether the video has one.
+
 Participation: The README gives Matthew research, script, slides and video, so I'd want proof that Sayed and Parinaz appear on camera.
 
 GitHub Collaboration (15/25)
