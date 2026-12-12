@@ -55,177 +55,240 @@ Please be honest and fair in your evaluation, First explain your scores briefly 
 
 ### AI Response:
 --- 
-CEP 146 – Project 2 Evaluation
-Project: Artificial Intelligence in Healthcare
-GitHub: CEPPROJECT2
-Presentation: Watch on YouTube
+CEP 146 – Project 2: Evaluation of AI in Healthcare
+I will evaluate this as an introductory college-level Computer Programming (CEP 146) project, using your four categories and the 100-point grading scale.
 
-I’ll evaluate this as an introductory college-level AI project, using your four categories and the 100-point grading rubric.
+I have access to your uploaded PowerPoint presentation, and I will distinguish between:
+- Verified work: Content and materials I can actually inspect.
+- Unverified work: Requirements that depend on GitHub activity, video participation, or other materials I cannot confirm.
+1. Initial assessment of your presentation
+Your topic, Artificial Intelligence in Healthcare, is relevant and appropriate for the course. Your presentation covers diagnostic applications, machine learning, benefits for medical professionals, and limitations involving accountability and data updates.
 
-One important distinction: I will assess the work that is actually visible in your repository and presentation, rather than awarding points simply because the topic is interesting. I’ll also distinguish between requirements that are missing and requirements that I cannot independently verify.
-1. Initial findings
-The GitHub repository is public and contains a README identifying the project as AI in Healthcare. It lists three team members and describes the project's general purpose: exploring how AI can improve patient care through diagnosis and operational improvements.
+Based on the actual slides and presentation script, I see several strengths:
+1. Good topic coverage: You discuss applications in radiology, cardiology, and surgery rather than explaining AI only in general terms.
+2. Balanced discussion: You acknowledge that AI has limitations, particularly concerning diagnostic errors, accountability, legal requirements, and outdated models.
+3. Accessible language: The explanations are relatively straightforward and appropriate for an introductory college audience.
+There are also some weaknesses. For example, the presentation makes claims about diagnostic accuracy without providing specific statistics or research examples. It would be stronger if you included a recent real-world healthcare AI development and explained its practical impact.
 
-However, I have already identified some issues in the repository:
-- The YouTube Link section in the README is empty.
-- The README does not currently show the required discussion question or sources.
-- The README identifies individual responsibilities, which is useful for understanding team contributions.
-- The repository currently displays five commits and two GitHub Issues.
-These are observations about the published repository, not assumptions about work that might exist elsewhere. GitHub
+One additional issue: the final slide says that there is still room for improvement, but the extracted presentation content does not show a clear, thought-provoking discussion question.
+2. Detailed grading
+PROVISIONAL INSTRUCTOR-STYLE ASSESSMENT
+40 / 100
+My provisional grade based on the materials I could verify. The inaccessible video and AI evaluation/reflection files prevent a complete assessment.
 
-2. GitHub collaboration assessment
-There is more positive evidence here than the README alone suggests.
-
-I checked the repository's Issues and Discussions sections:
-- Issues: The repository has two currently visible open issues, including tasks for AI evaluation and reflection. The issue descriptions show that the team divided project responsibilities. 
-  GitHub+2
-- Discussions: There are multiple discussions involving all three team members. For example, Parinaz suggested possible topics, Sayed responded with suggestions, and Matthew supported the healthcare topic. This is genuine evidence of team communication. 
-  GitHub+1
-- Pull requests: No pull requests are currently visible. 
-  GitHub
-- Branches: I could not independently verify the complete branch history.
-- Commit participation: The repository shows five commits, but the public page I could access did not expose enough author information to confirm that all three members contributed commits.
-This means your GitHub collaboration is not simply an empty repository: there is evidence of planning, communication and task organization. However, some of the required collaboration practices are not yet demonstrated.
-3. Provisional grading
-Scores are based on the publicly accessible evidence. The presentation score is provisional because I could not retrieve the YouTube video's actual content or playback details.
 1. Content & Presentation
-13/25
-What I can assess:
-- AI in Healthcare is a relevant and socially important subject.
-- The project summary identifies diagnosis and healthcare improvements as key applications.
-- The topic has potential to address both benefits and limitations of AI.
-What I cannot confirm:
-- Whether the presentation discusses a specific AI development from the last 6–12 months.
-- Whether the explanations are accurate and easy to understand.
-- Whether the video is between 2:30 and 3:00 minutes.
-- Whether all three members participate.
-- Whether the presentation ends with a thoughtful discussion question.
-Instructor's comment: The topic is appropriate, but the rubric evaluates the actual presentation, not just the subject. I would not award full marks without checking these elements.
+14/25
+
+
+
+Good subject coverage, but limited recent examples and no visible discussion question.
+
 2. GitHub Collaboration
-16/25
-Strengths:
-- Public repository with a recognizable project title.
-- Three team members are identified.
-- Individual responsibilities are listed.
-- Multiple discussions show genuine communication.
-- Issues have been created to organize tasks.
-Weaknesses:
-- The README is incomplete.
-- The YouTube link is missing from the README.
-- Sources and the final discussion question are missing.
-- No pull requests are visible.
-- Five commits are shown, but individual commit contributions are not confirmed.
-Instructor's comment: Your team has made a reasonable effort to use GitHub collaboratively. The biggest weakness is that the repository does not yet function as a complete project documentation page.
+17/25
+
+
+
+Good evidence of team communication, roles, issues and repository activity; pull requests are missing.
+
 3. AI Evaluation Setup
-0/25
-What is missing from the accessible repository:
-- Two AI model evaluations.
-- Full prompts submitted to both models.
-- The grading rubric included in the prompts.
-- Complete AI-generated responses.
-- Evidence that the prompts were specific and thoughtful.
-I found an AI evaluation issue, which indicates that the task was planned, but the issue itself is not evidence that the evaluations were completed. GitHub
+5/25
 
 
-Instructor's comment: This is currently the largest documented gap. Creating an issue to complete the work is a good start, but the actual deliverables need to be uploaded.
+
+The AI evaluation materials could not be verified in the accessible repository content.
+
 4. Reflection Quality
-0/25
-What is missing from the accessible repository:
-- A completed team reflection.
-- A comparison of the two AI evaluations.
-- Your opinion about whether the AI grades were fair.
-- Specific examples of how AI helped or failed during research.
-I found a Reflection issue, but its description only discusses dividing the reflection work among team members. It does not contain the completed reflection. GitHub
+4/25
 
 
-Instructor's comment: A reflection should demonstrate what your team learned, not simply describe the tasks completed.
-Total
-29/100
-29%
-Provisional evidence-based score, not a verified final grade for the video.
-4. Specific strengths
-I would highlight these three strengths when discussing the project:
 
-1. Relevant subject selection: Healthcare is an excellent area for discussing AI because it has real implications for patients, medical professionals and society.
+A reflection task exists, but I could not verify a completed reflection comparing two AI evaluations.
 
-2. Team organization: Your README identifies different responsibilities for Matthew, Sayed and Parinaz. This makes the division of work visible.
 
-3. Actual team communication: The Discussions section contains topic suggestions, responses and participation from the members. This is better evidence of collaboration than simply having three names in a README.
-5. Areas that need improvement
-These are the improvements I would prioritize before submission.
+Category 1 – Content & Presentation
+Score: 14/25
+Needs improvement
 
-Priority 1 – Complete the README
+What I liked:
+- The presentation follows a logical sequence: introduction, benefits, diagnostic applications, machine learning, limitations and conclusion.
+- You provide examples involving surgeons, cardiologists and radiologists.
+- You acknowledge that AI cannot simply be trusted without accountability and appropriate medical data.
+What reduced the score:
+1. Recency: Your research references are from 2025. Given the current assessment date of December 2026, these are not clearly within the last 6–12 months. The topic itself is relevant, but the rubric specifically asks for recent developments.
+2. Accuracy and depth: Statements such as AI tools frequently outperform human clinicians are too broad. Accuracy depends on the application, dataset, clinical setting and validation.
+3. Social importance: You explain how healthcare professionals benefit, but do not sufficiently explain the broader impact on patients, healthcare costs, access to healthcare, patient privacy and public trust.
+4. Discussion question: The extracted slides and script do not show a final discussion question.
+5. Participation and timing: I could not independently verify the video duration or whether all three members speak.
+My suggestions:
+- Include one recent real-world AI healthcare development from 2026.
+- Give one concrete example of AI detecting a disease and explain its benefits and limitations.
+- Add a slide explaining the impact on patients and society.
+- End with a question such as:
+"If an AI system makes an incorrect medical diagnosis, who should be held responsible: the doctor, the hospital, or the company that developed the AI?"
 
-Your README should contain all of the following:
-- Project title.
-- All three team members.
-- Topic summary.
-- Working YouTube link.
-- Final discussion question.
-- Research sources with links.
-- Each member's responsibilities.
-In particular, your YouTube link should be directly accessible from the repository.
+This would create a much stronger conclusion.
+Category 2 – GitHub Collaboration
+Score: 17/25
+Good progress
 
-Priority 2 – Complete the AI evaluation
+This is one of the stronger parts of your project.
 
-Create two separate evaluation records, one for each AI model.
+I reviewed the public repository, README, Issues and Discussions.
 
-For each model, save:
-- The complete prompt.
-- The complete grading rubric.
-- The AI model's name.
-- The complete AI response.
-- The score given to each category.
-- The total score.
-Do not save only the final numerical grade. Your instructor needs to see how the AI reached its conclusion.
-
-Priority 3 – Write a meaningful reflection
-
-Your reflection should answer these questions:
-- Which AI model gave your project the higher grade?
-- Why were the two grades different?
-- Which evaluation was more reasonable?
-- Did you agree with the AI's feedback?
-- Did AI help you find reliable information?
-- Did you encounter any inaccurate or misleading AI-generated information?
-Use actual examples from your project.
-
-Priority 4 – Improve GitHub evidence
-
-If you have time, make sure all members have meaningful commits and use branches and pull requests where appropriate. Also, make sure your Issues reflect completed work and are closed when finished.
-6. Information that is missing or unclear
-Here is exactly what I could not establish from the material available:
-Requirement	Finding
-Video duration	Not verified
-All members participate	Not verified
-Recent AI healthcare development	Not verified
-Accuracy of presentation	Not verified
-Final discussion question	Not verified
-YouTube link in README	Missing
-Research sources in README	Missing
-Three members' commits	Not verified
+Positive findings:
+- Your README identifies all three team members and their responsibilities.
+- The project topic and summary are included.
+- The YouTube link is included in the README.
+- The repository shows five commits on its main page.
+- There are two project issues, including tasks for AI evaluation and reflection.
+- Team discussions show participation from Matthew, Sayed and Parinaz in selecting the project topic and discussing responsibilities.
+- A Research branch is evidenced by your published research source file. 
+  GitHub+5
+What reduced the score:
+Requirement	My finding
+Repository organization	Basic but understandable
+Team members and roles	Present
+YouTube link	Present
+Topic summary	Present
+Issues	Present
+Branches	Evidence found
 Pull requests	None visible
-Branch usage	Not verified
-Two AI evaluations	Not found
-Full AI prompts and responses	Not found
-Completed reflection	Not found
-There is one important limitation: I could access your GitHub repository, but YouTube did not allow me to retrieve the actual video. Therefore, the 13/25 for Content & Presentation is a provisional assessment, not a judgment that your presentation is poor.
+Discussion board	Used
+All members' commits	Not fully verified
 
-Similarly, the zero scores for AI Evaluation and Reflection mean I could not find the required completed evidence in the accessible repository. They do not establish that your team has not done this work elsewhere.
-7. My overall instructor feedback
-If I were evaluating this project, my main concern would not be your choice of topic. AI in Healthcare is a strong topic for CEP 146.
+One important observation: the two issues for AI evaluation and reflection were still shown as open in the Issues page I inspected. This does not prove the work was not completed elsewhere, but it makes the repository look unfinished. 
+GitHub+1
 
-My main concern would be the completeness of your submission.
 
-You have evidence of planning, task allocation and communication. Those are positive signs. However, the project needs to demonstrate its research, AI evaluation and reflection in a way that another person can easily verify.
+My suggestions:
+- Create and merge at least one pull request to demonstrate collaboration.
+- Ensure all three members have visible commits.
+- Close completed issues.
+- Make sure the final README includes a direct link to the AI evaluation and reflection folders.
+Category 3 – AI Evaluation Setup
+Score: 5/25
+Insufficient evidence
 
-I would particularly recommend that you avoid leaving the AI evaluation and reflection until the last minute. Together, they account for 50% of your grade.
-8. What I need to give you a more accurate grade
-I would like to reassess your work rather than leave you with a potentially misleading grade.
+This is the category where I have the most uncertainty.
 
-There are two things that would help:
-1. The actual presentation: Upload the video here or send me its transcript. This will allow me to assess the content, accuracy, organization, participation, discussion question and timing.
-2. The completed evaluation materials: If your AI prompts, responses and reflection already exist but are not uploaded to GitHub, share them here.
-With those materials, I can replace the provisional scores with a much more reliable evaluation.
+Your README assigns AI evaluation to Parinaz, and your repository has an issue specifically for AI evaluation.
 
-My honest conclusion: Your GitHub collaboration shows a good foundation, but the publicly visible submission is incomplete against the rubric. I would focus on completing the documentation, AI evaluation and reflection before worrying about changing the topic or redesigning the whole presentation.
+However, I could not access the contents of the AI_evaluation directory through the provided repository link.
+
+Therefore, I cannot confirm whether:
+- Two different AI models were used.
+- Both complete prompts were saved.
+- The grading rubric was included in both prompts.
+- Both complete AI responses were saved.
+- The prompts were sufficiently specific and thoughtful.
+I am not saying that you did not complete this work. I am saying that I could not verify it.
+
+My suggestions:
+
+Your AI evaluation folder should ideally look like this:
+AI_evaluation/
+│
+├── AI_Model_1/
+│   ├── Prompt.md
+│   └── Response.md
+│
+└── AI_Model_2/
+    ├── Prompt.md
+    └── Response.md
+
+
+Each prompt should include the complete grading rubric, project links, presentation details and instructions to evaluate the actual submitted work rather than just the topic.
+Category 4 – Reflection Quality
+Score: 4/25
+Insufficient evidence
+
+I could see that your team created a GitHub issue for the reflection, but I could not locate and verify a completed reflection document.
+
+The rubric expects more than a general statement about using AI.
+
+A strong reflection should answer four questions:
+1. What were the grades suggested by the two AI models?
+2. Why were their grades different or similar?
+3. Does your group agree with their assessments? Why?
+4. How did AI help your research, and where did it provide incomplete or potentially misleading information?
+My suggestions:
+
+Include actual examples from your project.
+
+For instance, you could discuss how AI helped identify healthcare applications, but also how you needed to verify claims about diagnostic accuracy against academic research.
+
+Most importantly, compare the two AI models explicitly. Simply presenting two grades without discussing the differences would not satisfy the reflection requirement.
+
+3. Specific strengths of your project
+I would highlight these three strengths:
+
+1. Appropriate topic selection
+
+AI in Healthcare is a meaningful subject for an introductory AI course. It allows you to explain practical applications rather than focusing only on technical definitions.
+
+2. Good division of responsibilities
+
+Your README identifies different responsibilities for research, presentation materials, reflection and AI evaluation. Your GitHub discussions also show that the team discussed and negotiated those responsibilities.
+
+3. Balanced perspective
+
+You did not present AI as a perfect solution. Discussing accountability, medical data updates and diagnostic limitations makes the presentation more balanced.
+4. Most important improvements
+If I were advising your group before final submission, I would prioritize these:
+Priority	Improvement	Why it matters
+1	Complete AI evaluation documentation	Essential requirement worth 25 points
+2	Complete reflection comparing two AI models	Essential requirement worth 25 points
+3	Add a 2026 healthcare AI example	Improves the recency requirement
+4	Add a thoughtful discussion question	Explicit presentation requirement
+5	Demonstrate pull-request collaboration	Strengthens GitHub evidence
+6	Verify all members participate in video	Explicit presentation requirement
+
+5. Other important comments
+Research quality
+I also reviewed your Research/Source.md file.
+
+You have two academic references:
+- A 2025 review published in Health Science Reports.
+- A 2025 review published in Frontiers in Digital Health.
+This is a positive aspect. You are using academic research rather than relying entirely on general websites. Your research also discusses specific applications, including atrial fibrillation detection and surgical assistance.
+
+However, your research could be stronger by including:
+- More recent studies or developments from 2026.
+- Direct links between the research findings and statements in your presentation.
+- More discussion of patient privacy, algorithmic bias and clinical validation.
+
+GitHub
+Presentation quality
+I reviewed the uploaded PowerPoint and its extracted presentation script. The structure is understandable, but the slides and script could be more polished.
+
+For example:
+
+- Slide 2: "Artificial Intelligence in Healthcare has change the way professional perform their jobs."
+
+Better: "Artificial intelligence is changing how healthcare professionals perform their jobs."
+
+- Slide 3: "AI-powered diagnostic tools are remarkably accurate."
+
+Better: "AI-powered diagnostic tools have demonstrated promising results in certain medical applications."
+
+These changes would improve professionalism and scientific accuracy.
+PresentationSlides.pptx
+
+6. Final assessment and information I still need
+PROVISIONAL PROJECT GRADE
+40/100
+Provisional
+
+This is not necessarily the grade your project deserves. It reflects the evidence I could verify, including the missing AI evaluation and reflection materials.
+
+There are three things I would like to clarify before giving you a more reliable final grade:
+
+1. AI Evaluation: Can you share the actual contents of your AI_evaluation folder? I need to see both AI prompts and their complete responses.
+
+2. Reflection: Is your completed group reflection available somewhere in the repository, or is it still being prepared?
+
+3. YouTube presentation: I could not access the video's content to verify its duration, speaking participation and final discussion question. Could you upload the video or provide its transcript?
+
+My overall opinion: Your project has a good foundation. The topic, research direction, presentation structure and initial GitHub collaboration are reasonable. However, the AI evaluation and reflection sections represent half of the total grade, so I would not consider the assessment complete without reviewing them.
+
+If you share those missing materials, I can reassess Categories 3 and 4 and give you a much fairer final grade based on the actual completed work rather than missing evidence.
