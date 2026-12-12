@@ -69,4 +69,18 @@
   * **Align Slides with Research Nuance:** Replace broad claims like "remarkably accurate" with balanced, evidence-backed statements from our research, paraphrase slide text cleanly, and add visuals/diagrams to break up text-heavy slides.
   * **Follow Full GitHub Workflow & Privacy Practices:** Merge the `Research` branch into `main` using a formal pull request, ensure every member has visible commits, close completed issues, and remove student ID numbers from the public README.
 * **What Is NOT Worth Changing:**
-  * **Our Core Topic and Structure:** Both models agreed that "AI in Healthcare" and our progression from benefits to real-world diagnostic examples (radiology, cardiology, surgery) to ethical/legal limitations worked very well. Keeping that core structure and balanced perspective is worth preserving rather than starting over with a brand-new topic. 
+  * **Our Core Topic and Structure:** Both models agreed that "AI in Healthcare" and our progression from benefits to real-world diagnostic examples (radiology, cardiology, surgery) to ethical/legal limitations worked very well. Keeping that core structure and balanced perspective is worth preserving rather than starting over with a brand-new topic.
+ 
+  * ## Part B — AI Research Assistance Reflection
+
+### B1. How You Used AI During Research
+* **AI Tools Used:** ChatGPT and Claude
+* **Specific Tasks:**
+  * **Brainstorming & Topic Scoping:** Exploring real-world applications of artificial intelligence in medicine (such as radiology imaging, cardiology diagnostics, and surgical assistance) and identifying ethical limitations like legal accountability and outdated training data.
+  * **Structuring & Drafting:** Organizing our presentation flow (introduction, benefits, applications, limitations, conclusion) and refining speaker notes into clear, introductory-level language.
+  * **Project Review & Quality Assurance:** Using both ChatGPT and Claude as mock college instructors with the official CEP 146 rubric to audit our slides, GitHub repository, and research sources before final submission.
+
+   * ### B2. What Worked Well
+* **Most Useful Assistance:** Using AI to simulate a strict rubric-based grading review before our final deadline was the most helpful part of the process. It acted like a second pair of eyes across our slides, speaker notes, and GitHub repository simultaneously.
+* **Specific Example:** When we provided Claude with our repository link and grading rubric, it cross-checked our `PresentationSlides.pptx` against our `Research/Source.md` file. It pointed out that our slide claimed AI diagnostics were "remarkably accurate" while our own research notes documented that 99% of imaging studies lacked rigorous methodology—and it also spotted that our student numbers were exposed in a public GitHub repo. Catching both scientific overstatements and a privacy issue before final submission was genuinely valuable.
+
