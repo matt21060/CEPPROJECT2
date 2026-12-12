@@ -40,3 +40,33 @@
   * **Fix Scientific Accuracy & Paraphrasing:** Soften the claim that diagnostic tools are "remarkably accurate" by including the caveat from our own `Source.md` (that a 2019 meta-analysis found 99% of imaging studies lacked rigorous methodology), remove unverified mentions of "genomes" on Slide 4, and rewrite text on Slides 2–3 that closely mirrors the abstract of Source 2.
   * **GitHub & Privacy Fixes:** Merge the `Research` branch into `main`, add sources to the README, ensure all members have commits and use a pull request, and remove student numbers from the public repository.
   * **Slide Polish:** Add visuals/diagrams instead of text-only bullets and proofread typos (e.g., "constantly change environment," "a issue," "Ai").
+
+   * ### A3. Comparison — What Was Similar? What Was Different?
+* **Where the Two AI Models Agreed:**
+  * **Identical Content Score (14/25):** Both models gave the exact same score for Content & Presentation and cited the same core reasons: our 2025 sources are slightly outside the 6–12 month window for December 2026, our slides lack a visible final discussion question, and our claim that AI tools are "remarkably accurate" is too broad without supporting data.
+  * **Praise for Structure and Balance:** Both praised the logical flow of our slides and appreciated that we addressed AI accountability and limitations rather than only its benefits.
+  * **GitHub & Proofreading Feedback:** Both noticed the lack of visible pull requests, pointed out grammar/spelling errors on the slides, and noted that they could not verify the YouTube video or the `AI_evaluation` folder contents.
+* **Where They Disagreed:**
+  * **Scoring Approach on Unverified Work:** ChatGPT assigned low numerical scores (5/25 and 4/25) for the missing AI Evaluation and Reflection sections, resulting in a 40/100 total. Claude refused to assign numbers to unverified categories ("Not scored") and graded us out of 50 (29/50) while projecting what our final grade would be once those files were added.
+  * **GitHub Collaboration Score (17/25 vs. 15/25):** ChatGPT was able to inspect our Issues and Discussions boards and gave us 17/25 for seeing team communication and open issues. Claude was blocked from viewing those tabs and noticed that our sources were still sitting on the `Research` branch rather than `main`, giving us 15/25.
+* **Which AI Gave More Useful Feedback and Why:**
+  * **Claude gave slightly sharper, more actionable critique on content accuracy**, while **ChatGPT gave better structural guidance on GitHub and project organization**. Claude cross-referenced our slides against our `Source.md` file line-by-line—catching that we ignored our own research caveat about 99% of imaging studies lacking rigor, pointing out an unsupported claim about "genomes," flagging close paraphrasing from an abstract, and warning us to remove student numbers for privacy. ChatGPT was more helpful in showing how to organize our `AI_evaluation` directory and prioritizing our next steps in a ranked table
+
+   * ### A4. Do You Agree With the AI's Grade?
+* **Is the AI's Suggested Grade Fair?**
+  * Yes, the provisional scores are fair based on what the models could actually see at the time of testing. Because we ran the AI evaluations before uploading the completed AI evaluation files and this reflection document, it makes sense that both models deducted heavily or withheld points for Categories 3 and 4 (worth 50 points combined). Their 14/25 score for Content & Presentation is also fair because our slides left out a clear discussion question and used 2025 sources instead of 2026 ones.
+* **What Surprised Us:**
+  * We were surprised by how closely Claude compared our slide text against our `Research/Source.md` file. It caught that our own research notes mentioned a major flaw in AI imaging studies (99% lacking rigorous methodology), yet our slides called diagnostic AI "remarkably accurate." We were also surprised (and grateful) that Claude caught our student numbers being publicly visible in the repository.
+* **What the AI Got Wrong, Missed, or Misunderstood:**
+  * Neither AI could watch or verify our YouTube video because automated web fetches were blocked, so they assumed we might not have a discussion question or equal speaking participation based solely on the slide deck.
+  * Claude was blocked from viewing our GitHub Issues, Discussions, and commit history, which caused it to miss the team communication and planning that ChatGPT was able to see.
+  * ChatGPT gave us 5/25 and 4/25 for AI Evaluation and Reflection as if they were poorly done, even though they were simply not finished yet at the time we generated the evaluation.
+
+### A5. What Would You Do Differently?
+* **What We Would Change If We Redid the Project:**
+  * **Include a Clear Discussion Question Everywhere:** Put a specific, thought-provoking question (such as who bears responsibility when a medical AI makes a diagnostic error) on the final slide, in the video outro, and in the README.
+  * **Use 2026 Sources & Narrow the Focus:** Replace or supplement our 2025 papers with a specific 2026 healthcare AI development so it strictly meets the 6–12 month recency rule.
+  * **Align Slides with Research Nuance:** Replace broad claims like "remarkably accurate" with balanced, evidence-backed statements from our research, paraphrase slide text cleanly, and add visuals/diagrams to break up text-heavy slides.
+  * **Follow Full GitHub Workflow & Privacy Practices:** Merge the `Research` branch into `main` using a formal pull request, ensure every member has visible commits, close completed issues, and remove student ID numbers from the public README.
+* **What Is NOT Worth Changing:**
+  * **Our Core Topic and Structure:** Both models agreed that "AI in Healthcare" and our progression from benefits to real-world diagnostic examples (radiology, cardiology, surgery) to ethical/legal limitations worked very well. Keeping that core structure and balanced perspective is worth preserving rather than starting over with a brand-new topic. 
